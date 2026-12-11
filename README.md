@@ -207,7 +207,7 @@ The architecture can be adapted to different business environments:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/ai-customer-support-automation.git
+git clone https://github.com/shijohnjoseph/Intelligent-AI-Customer-Support-Automation.git
 
 # Navigate to the project
 cd ai-customer-support-automation
