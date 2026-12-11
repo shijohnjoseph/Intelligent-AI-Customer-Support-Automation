@@ -304,6 +304,6 @@ The objective is to move beyond simple LLM integrations and demonstrate how to d
 
 ---
 
-\<p align="center">   ⭐ If you find this project interesting, consider giving it a star! \</p>
+<p align="center">   ⭐ If you find this project interesting, consider giving it a star! </p>
 
-\<p align="center">   \<b>Built with Python • Generative AI • Intelligent Agents\</b> \</p>
+<p align="center">   <b>Built with Python • Generative AI • Intelligent Agents</b> </p>
