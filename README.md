@@ -284,15 +284,6 @@ This project demonstrates practical experience and exploration in:
 
 ---
 
-## 📖 Learning Reference
-
-This project is developed with reference to the Datalumina Customer Support Automation learning guide.
-
-Documentation: [https://learn.datalumina.com/docs/customer-support-automation/project-setup](https://learn.datalumina.com/docs/customer-support-automation/project-setup)
-
-The repository should include appropriate attribution for the original learning material and clearly identify any independent modifications or extensions.
-
----
 
 ## 👨‍💻 About This Project
 
